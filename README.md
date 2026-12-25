@@ -4,6 +4,8 @@
 Mingjie Liu<sup>*</sup>, Keren Zhu<sup>*</sup>, Jiaqi Gu, Linxiao Shen, Xiyuan Tang, Nan Sun, David Z. Pan \
 2020 Design, Automation Test in Europe Conference Exhibition (DATE)
 
+**Note on Table IV (DATE 2020).** Some Recall entries for the `w/o` baseline (random initialization) may reflect the false omission rate (FOR). For OTA2–OTA4 at α = 0.10 and 0.01, please use this baseline’s Recall, F1, and FOR values with caution until they can be verified against the original logs.
+
 ![pre_ext](./images/pre_ext.jpg)
 ![CNN](./images/3DCNN.jpg)
 
